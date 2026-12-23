@@ -18,7 +18,7 @@
 
 ## 运行与部署
 
-- **零依赖直接运行**：使用任意现代浏览器（Chrome / Edge / Safari / Firefox）双击打开 `haochi_jingwang_ai.html` 即可完整交互，无需后端服务器或 API Key。
+- **零依赖直接运行**：使用任意现代浏览器（Chrome / Edge / Safari / Firefox）双击打开 `index.html` 即可完整交互，无需后端服务器或 API Key。
 - **数据隐私**：所有聊天记录、学习打卡、测验最高分均仅保存在用户浏览器本地 `localStorage` 中，不向任何第三方服务器上传用户输入文本。
 - **正式部署扩展建议**：可将内置知识库迁移至 Dify / Coze / 校园私有大模型平台的 RAG 向量知识库，并按《人工智能生成合成内容标识办法》保留显性 AI 标识与人工复核机制。
 
@@ -26,7 +26,7 @@
 
 ```text
 .
-├── haochi_jingwang_ai.html   # 单文件自包含交互式智能体应用（内嵌Base64吉祥物图标）
+├── index.html   # 单文件自包含交互式智能体应用（内嵌Base64吉祥物图标）
 ├── README.md                 # 项目说明文档
 └── LICENSE                   # 开源协议（MIT License with No-Claude Addendum）
 ```
