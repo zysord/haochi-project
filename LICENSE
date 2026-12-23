@@ -1,0 +1,25 @@
+MIT License (with No-Claude Addendum)
+​Copyright (c) 2026 皓齿清朗 AI 项目团队（口腔医学院）
+​Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+​The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+​No-Claude Addendum (附加条款：禁用 Claude 条款)
+​Notwithstanding the permissive grant above, the Software (including its
+source code, prompt templates, knowledge base entries, and documentation)
+may NOT be used, ingested, fine-tuned upon, executed by, reproduced inside,
+or deployed as part of Anthropic's "Claude" AI models, services, agents,
+or APIs without explicit prior written permission from the copyright holder.
+​(说明：本附加条款为项目作者自定义的限制性补充条款，基于标准 MIT 协议扩展；
+若在第三方场景下需使用纯标准开源许可，请先联系版权方确认。)
+​THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
